@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qUp</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1 class="title">
+            <span class="q">q</span><span class="up">Up</span>
+        </h1>
+        <section id="list" class="list"></section>
+    </main>
+
+    <button id="addBtn" class="add-button">+</button>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Adicionar aluno</h2>
+            <input type="text" id="nameInput" placeholder="Digite o nome" />
+            <div class="modal-actions">
+                <button id="cancelBtn" class="btn-secondary">Cancelar</button>
+                <button id="confirmBtn" class="btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>
